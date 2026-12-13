@@ -20,7 +20,7 @@ I'm a software developer with 10+ years of experience in building web applicatio
 
 ### 📫 Connect With Me
 
-- **GitHub:** [@your-username](https://github.com/dehghani-mehdi)
+- **GitHub:** [@dehghani-mehdi](https://github.com/dehghani-mehdi)
 
 ---
 
