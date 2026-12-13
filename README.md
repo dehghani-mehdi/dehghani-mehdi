@@ -1,16 +1,27 @@
-### Hi there 👋
+# Hi, I'm Mehdi Dehghani 👋
 
-<!--
-**dehghani-mehdi/dehghani-mehdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior .NET Developer | Full-Stack Web Developer
 
-Here are some ideas to get you started:
+I'm a software developer with 10+ years of experience in building web applications and software solutions. I enjoy designing clean architectures, writing maintainable code, and solving complex technical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+- **Backend:** C#, .NET, ASP.NET Core, Web API
+- **Architecture:** Clean Architecture, DDD, CQRS, SOLID
+- **Database:** SQL Server, SQLite, Entity Framework Core
+- **Frontend:** JavaScript, React, jQuery, HTML, CSS
+- **Tools:** Git, GitHub, Visual Studio, VS Code
+
+### 🚀 What I'm Working On
+
+- Building scalable applications with .NET.
+- Exploring software architecture and design patterns.
+- Improving my skills in modern web development.
+
+### 📫 Connect With Me
+
+- **GitHub:** [@your-username](https://github.com/dehghani-mehdi)
+
+---
+
+*Always learning, building, and improving.*
